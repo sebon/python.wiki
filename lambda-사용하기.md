@@ -6,6 +6,7 @@ But 실제로 codewar에서 문제를 접하고 나니 아하! 이래서 사용�
 책에서는 - 한줄의 간단한 함수가 필요한 경우나 프로그램의 가독성을 위해 혹은 함수를 인자로 넘겨줄 때 사용
 코드를 보면 이해가 더 잘되는데
 http://www.codewars.com/kata/54784a99b5339e1eaf000807
+`
     def get_function(sequence):  
         m = sequence[0]
         n = sequence[1]-m
@@ -14,3 +15,4 @@ http://www.codewars.com/kata/54784a99b5339e1eaf000807
             if (new != n):
                 return   'Non-linear sequence'
     return lambda x: x*n+m
+`
